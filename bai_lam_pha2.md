@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Họ tên:**Nguyễn Văn Mạnh Tùng
+- **Lớp:**HN-KS26-CNTT3
+- **Link repository:**https://github.com/nvmanhtung2008-boop/HN-KS26-CNTT3_GDWeb_H01.git
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.7. Responsive mobile-first
